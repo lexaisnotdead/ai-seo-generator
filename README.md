@@ -174,14 +174,26 @@ Then open `http://localhost:3000`.
 
 Create a flow that accepts a `question` input and returns JSON text. A minimal setup is:
 
-- a chat model node
+- an LLM node
 - a prompt node
-- a prediction endpoint
+- an LLM Chain node
 
 Recommended system instruction:
 
 ```text
 You are an expert SEO copywriter. Always respond in valid JSON only.
+
+Return exactly this JSON shape:
+{
+  "title": "...",
+  "meta_description": "...",
+  "h1": "...",
+  "description": "...",
+  "bullets": ["...", "...", "...", "...", "..."]
+}
+
+User request:
+{question}
 ```
 
 After creating the flow, copy its prediction endpoint URL into `FLOWISE_API_URL`.
