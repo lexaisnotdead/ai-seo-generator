@@ -1,0 +1,8 @@
+node_modules/
+dist/
+.cache/
+.env
+.env.flowise
+flowise-data/
+*.js.map
+NOTES.md

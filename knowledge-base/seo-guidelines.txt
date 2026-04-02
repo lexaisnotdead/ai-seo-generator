@@ -1,0 +1,67 @@
+SEO BEST PRACTICES FOR E-COMMERCE PRODUCT PAGES
+
+## Title Tags
+A good product title tag should be 50-60 characters long. Include the primary keyword near the beginning.
+Format: [Primary Keyword] - [Brand/Model] | [Store Name]. Avoid keyword stuffing.
+Titles must be unique for each product page on the site.
+
+## Meta Descriptions
+Meta descriptions should be 150-160 characters. Include a clear call to action (e.g., "Shop now", "Buy today", "Free shipping").
+Mention the key benefit or USP of the product. Include primary and secondary keywords naturally.
+Meta descriptions do not directly affect rankings but improve click-through rates significantly.
+
+## H1 Tags
+Each page must have exactly one H1 tag. It should contain the main product keyword.
+H1 should be descriptive and match user search intent. It can be slightly different from the title tag.
+Example: "Nike Air Max 270 – Men's Running Shoes"
+
+## Product Descriptions
+Write unique descriptions of at least 150-300 words. Avoid copy-pasting manufacturer descriptions.
+Use natural language and include LSI (Latent Semantic Indexing) keywords.
+Structure content with short paragraphs for readability. Address customer pain points and benefits.
+Include materials, dimensions, compatibility, and usage tips when relevant.
+
+## Bullet Points
+Use 4-6 bullet points to highlight key features and benefits. Start each bullet with a strong verb or key attribute.
+Keep bullets concise: 10-20 words each. Include technical specs in bullets where applicable.
+Example bullets: "Lightweight foam sole for all-day comfort", "Available in 8 colors and 10 sizes".
+
+## Category-Specific Guidelines
+
+### Electronics
+Emphasize specs: processor, RAM, battery life, display size. Mention compatibility (iOS/Android, Windows/Mac).
+Include model numbers for searchability. Highlight warranty and support.
+
+### Clothing & Apparel
+Include fabric composition (e.g., "100% organic cotton"). Mention fit type (slim, regular, oversized).
+Add care instructions. Emphasize style and occasion (casual, formal, sport).
+
+### Home & Garden
+Highlight dimensions and weight. Mention materials (stainless steel, wood, BPA-free plastic).
+Include assembly requirements. Add indoor/outdoor suitability.
+
+### Beauty & Health
+List active ingredients. Include skin/hair type suitability. Mention cruelty-free, vegan, dermatologist-tested claims.
+Add usage instructions and quantity/volume information.
+
+### Sports & Outdoors
+Emphasize performance features. List activity types suitable for the product.
+Include waterproof/weather resistance ratings. Mention weight for portability.
+
+## Keyword Usage Rules
+Primary keyword: appear in title, H1, first paragraph, and meta description.
+Secondary keywords: spread naturally through description and bullets.
+Keyword density: 1-2% — do not over-optimize.
+Use synonyms and related terms to avoid repetition.
+
+## Structured Data Tips
+Products should have Schema.org Product markup with: name, description, image, price, availability, brand, review/rating.
+This improves chances of rich snippets in search results.
+
+## Common SEO Mistakes to Avoid
+- Duplicate content across product variants (use canonical tags)
+- Missing alt text on product images
+- Thin content under 100 words
+- Generic descriptions like "High quality product at a great price"
+- Ignoring mobile optimization
+- Slow page load times due to uncompressed images
