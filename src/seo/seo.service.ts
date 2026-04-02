@@ -1,7 +1,6 @@
 import {
   Injectable,
   Logger,
-  BadRequestException,
   UnprocessableEntityException,
 } from '@nestjs/common';
 import { GenerateSeoDto } from './dto/generate-seo.dto';
