@@ -7,6 +7,19 @@ NestJS MVP that generates structured SEO copy for e-commerce products using:
 - a Flowise prediction endpoint for final text generation
 - Zod validation for input and output contracts
 
+## Overview
+
+- [Stack](#stack)
+- [Architecture](#architecture)
+- [Retrieval Flow](#retrieval-flow)
+- [Request Lifecycle](#request-lifecycle)
+- [Project Structure](#project-structure)
+- [Setup](#setup)
+- [Running the Project](#running-the-project)
+- [Knowledge Base and Ingestion](#knowledge-base-and-ingestion)
+- [API](#api)
+- [Environment Variables](#environment-variables)
+
 ## Stack
 
 - NestJS
